@@ -11,6 +11,7 @@ import { WeatherAdvisory } from "@/components/famrut/WeatherAdvisory";
 import { SchemesPanel } from "@/components/famrut/SchemesPanel";
 import { QuickActions } from "@/components/famrut/QuickActions";
 import { StatusFooter } from "@/components/famrut/StatusFooter";
+import { ExpenseChat } from "@/components/famrut/ExpenseChat";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -60,6 +61,7 @@ function Index() {
               <div className="col-span-12 xl:col-span-8 space-y-6">
                 <MapPanel />
                 <AlertsPanel />
+                <ExpenseChat />
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <WeatherAdvisory />
                   <SchemesPanel />
